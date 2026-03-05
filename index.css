@@ -1,0 +1,413 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.hero{
+    background-image: url(img/pexels-ivan-samkov-7213192.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+    
+}
+.overlay {
+  background-color: rgba(0, 0, 0, 0.192);
+   padding-bottom: 20px;
+ 
+}
+.navbar {
+    padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  border-bottom: 2px solid whitesmoke;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+.cta {
+  background: #c4ff4d;
+  color: black;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 50px;
+}
+.hero-content {
+
+  padding: 3rem;
+  margin: 50px 50px;
+  
+  color: white;
+  
+}
+
+
+    .circle {
+      width: 40px;
+      height: 40px;
+      background-color: #165d63; 
+      border-radius: 50%;
+      
+     
+    }
+    .halfmoon{
+         width: 40px;
+      height: 40px;
+      border-radius: 50%;
+       box-shadow:10px 0 0 yellow;
+      margin-left: 3px;
+      
+    }
+    .logo{
+        display: flex;
+        flex-direction: row;
+    }
+    .logo h1{
+        color: white;
+        padding: 8px 20px;
+    }
+
+    .hero ul li a{
+        color: white;
+        text-decoration: none;
+    }
+    .text-box{
+        display: flex;
+        text-align: center;
+        justify-content: center;
+        
+    }
+    .text-box h1{
+        background-color: white;
+        color: black;
+        padding: 20px;
+        font-size: 50px;
+        border-radius: 10%;
+         
+    }
+    .description {
+
+          font-size: 20px;
+        padding: 20px;
+      
+ }
+
+
+.clients-section {
+  padding: 4rem 3rem;
+  background-color: #dcdcdc;
+}
+
+.clients-text {
+    display: grid;
+  justify-content: center; 
+  align-items: center;  
+}
+
+
+
+.clients-text h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0b2b24;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.clients-text h1 span {
+  color: #0b2b24;
+}
+
+.clients-text p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+.callback-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: #0b2b24;
+  border-bottom: 1px solid #0b2b24;
+  padding-bottom: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: all 0.3s ease;
+}
+
+.callback-link:hover {
+  color: #40c057;
+  border-color: #40c057;
+}
+
+
+.clients-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+} 
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.feature .icon {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #dcdcdc;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #0b2b24;
+}
+
+.feature h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0b2b24;
+}
+
+.feature p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.services-section {
+  padding: 4rem 1rem;
+  text-align: center;
+   margin: auto;
+   align-items: center;
+   background-color: #f7faf9;;
+ 
+}
+
+
+
+.services-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #0b2b24;
+}
+
+.services-header p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 3rem;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+
+.service-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  background-color: #d6fd5c;
+}
+
+
+
+.service-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+
+.service-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+
+.service-card p {
+  font-size: 15.2px;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+
+.arrow {
+  font-size: 19.2px;
+  color: #0b2b24;
+  font-weight: bold;
+}
+
+
+.testimonial-section {
+  padding: 4rem 2rem;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  border-bottom: 2px dotted grey;
+}
+
+.testimonial-header h2 {
+  color: #103e1f;
+  font-size: 3rem;
+  font-weight: 700;
+   margin-left: 200px;
+  
+}
+
+.testimonial-header h2 span {
+  font-weight: 500;
+}
+
+.testimonial-content {
+  max-width: 600px;
+}
+
+.testimonial-content p {
+  font-size: 1.1rem;
+  color: #1a1a1a;
+  margin: 1rem 0;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.client-info img {
+  width: 50px;
+  border-radius: 50%;
+}
+
+.client-info strong {
+  font-weight: 600;
+}
+
+.client-info span {
+  font-size: 0.875rem;
+  color: #777;
+}
+
+.quote-icon {
+  margin-left: auto;
+  background: #d7ff54;
+  color: #1a1a1a;
+  padding: 0.6rem 1rem;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.slide-counter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-left: 200px;
+
+}
+
+.slide-counter hr {
+  width: 200px;
+  border: none;
+  border-top: 1px solid #000;
+}
+
+.slide-counter span {
+  font-size: 0.875rem;
+  color: #999;
+}
+
+.brands-section {
+ 
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.brands {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.brands img {
+  height: 50px;
+  object-fit: contain;
+}
+
+.video-section {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+
+
+.video-background {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.video-overlay h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+.play-button {
+  background: #d7ff54;
+  color: black;
+  border-radius: 50%;
+  padding: 2rem;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.play-button span {
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+}
+
